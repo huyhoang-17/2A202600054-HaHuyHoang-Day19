@@ -15,8 +15,6 @@ Bọn em là **StudyLens AI**. Bọn em giúp **sinh viên VN** giải quyết *
 
 ## SCRIPT ĐỌC TO (45–60 giây)
 
-*Đọc tự nhiên, nhịp vừa phải — không đọc như báo cáo.*
-
 ---
 
 **[S — Situation]**
@@ -35,4 +33,4 @@ Bọn em đang gọi 150 nghìn đô seed để xây team và đạt 2.000 payin
 
 ---
 
-*Thời lượng ước tính: ~50 giây ở tốc độ đọc bình thường (≈ 100 từ). Nằm trong khung 45–60 giây ✓*
+*Thời lượng: ~50 giây ở tốc độ đọc bình thường (≈ 100 từ). Nằm trong khung 45–60 giây ✓*
